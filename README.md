@@ -8,6 +8,11 @@ A minimal theme package for divanv.com projects.
 - **Fonts** - IBM Plex Serif (body), IBM Plex Mono (code), Ubuntu Mono (logo/buttons)
 - **JS** - Mermaid diagrams, KaTeX auto-render, code copy button
 
+## Typography Rules
+
+- **Published content** (documents, articles, long-form notes): use IBM Plex Serif for prose and IBM Plex Mono for code.
+- **Interactive system UI** (buttons, navigation, controls, file trees, breadcrumbs): use Ubuntu Mono.
+
 ## Usage
 
 ```html

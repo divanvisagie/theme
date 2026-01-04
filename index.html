@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>divanv.com theme</title>
+    <link rel="stylesheet" href="divanv.css">
+</head>
+<body>
+    <nav>
+        <div>
+            <a href="/" class="brand">
+                Divan Visagie<span class="separator">/</span>Theme
+            </a>
+            <div class="links">
+                <a href="#typography">Typography</a>
+                <a href="#components" class="full">Components</a>
+                <a href="https://github.com/divanvisagie/theme">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>divanv.com theme</h1>
+        <p class="text-muted">A minimal theme package for divanv.com projects.</p>
+
+        <hr>
+
+        <h2 id="navbar">Navbar</h2>
+        <p>The navbar uses a simple structure:</p>
+        <pre><code>&lt;nav&gt;
+    &lt;div&gt;
+        &lt;a href="/" class="brand"&gt;
+            Site Name&lt;span class="separator"&gt;/&lt;/span&gt;Page
+        &lt;/a&gt;
+        &lt;div class="links"&gt;
+            &lt;a href="#"&gt;Link 1&lt;/a&gt;
+            &lt;a href="#" class="full"&gt;Hidden on mobile&lt;/a&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/nav&gt;</code></pre>
+
+        <hr>
+
+        <h2 id="typography">Typography</h2>
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <h3>Heading 3</h3>
+        <h4>Heading 4</h4>
+        <p>Body text with <a href="#">a link</a> and <code>inline code</code>.</p>
+
+        <hr>
+
+        <h2>Blockquote</h2>
+        <blockquote>
+            "The best code is no code at all."
+        </blockquote>
+
+        <hr>
+
+        <h2 id="components">Buttons</h2>
+        <p>
+            <button>Default</button>
+            <button class="button-outline">Outline</button>
+            <button class="button-clear">Clear</button>
+            <button disabled>Disabled</button>
+        </p>
+
+        <hr>
+
+        <h2>Forms</h2>
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com">
+
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Your message"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <hr>
+
+        <h2>Code</h2>
+        <p>Inline: <code>const x = 42;</code></p>
+        <pre><code>function greet(name) {
+    return `Hello, ${name}!`;
+}
+
+console.log(greet('World'));</code></pre>
+
+        <hr>
+
+        <h2>Mermaid</h2>
+        <pre><code class="language-mermaid">flowchart LR
+    A[Start] --> B{Theme?}
+    B -->|Light| C[Warm off-white]
+    B -->|Dark| D[Gruvbox base]
+    C --> E[Readable contrast]
+    D --> E[Readable contrast]</code></pre>
+
+        <hr>
+
+        <h2>Table</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Variable</th>
+                    <th>Light</th>
+                    <th>Dark</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>--accent-color</td>
+                    <td class="accent">#d65d0e</td>
+                    <td class="accent">#d65d0e</td>
+                </tr>
+                <tr>
+                    <td>--background-color</td>
+                    <td>#f8f6f2</td>
+                    <td>#282828</td>
+                </tr>
+                <tr>
+                    <td>--text-color</td>
+                    <td>#222222</td>
+                    <td>#e6e0d6</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr>
+
+        <h2>Lists</h2>
+        <ul>
+            <li>Unordered item one</li>
+            <li>Unordered item two</li>
+            <li>Unordered item three</li>
+        </ul>
+        <ol>
+            <li>Ordered item one</li>
+            <li>Ordered item two</li>
+            <li>Ordered item three</li>
+        </ol>
+
+        <hr>
+
+        <h2>Usage</h2>
+        <pre><code>&lt;!-- CSS --&gt;
+&lt;link rel="stylesheet" href="https://divanv.com/theme/divanv.css"&gt;
+
+&lt;!-- JS (optional) --&gt;
+&lt;script src="https://divanv.com/theme/divanv.js"&gt;&lt;/script&gt;</code></pre>
+    </div>
+
+    <footer>
+        <a href="https://divanv.com">Home</a>
+        <a href="https://github.com/divanvisagie">GitHub</a>
+        <a href="https://divanv.com/cv">CV</a>
+    </footer>
+
+    <script src="vendor/mermaid.min.js"></script>
+    <script src="divanv.js"></script>
+</body>
+</html>

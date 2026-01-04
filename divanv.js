@@ -72,6 +72,23 @@
     }
 
     // ==========================================================================
+    // KaTeX Support
+    // ==========================================================================
+
+    function initKatex() {
+        if (!window.renderMathInElement || !window.katex) {
+            return;
+        }
+
+        window.renderMathInElement(document.body, {
+            delimiters: [
+                { left: '$$', right: '$$', display: true },
+                { left: '$', right: '$', display: false }
+            ]
+        });
+    }
+
+    // ==========================================================================
     // Code Copy Buttons
     // ==========================================================================
 
@@ -145,6 +162,7 @@
 
     function init() {
         initMermaid();
+        initKatex();
         initCopyButtons();
         initThemeListener();
     }

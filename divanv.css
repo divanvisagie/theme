@@ -51,20 +51,20 @@
     --accent-color: #d65d0e;
 
     /* Backgrounds */
-    --background-color: #f8f6f2;
-    --code-background: #f1efe9;
+    --background-color: #ffffff;
+    --code-background: #f5f1ea;
 
     /* Text */
-    --text-color: #222222;
+    --text-color: #1f1b18;
     --title-color: #1a1714;
-    --subtitle-color: #3b3531;
+    --subtitle-color: #4a4038;
 
     /* Links */
     --link-color: #1a4fb5;
     --link-color-visited: #5a3c99;
 
     /* Borders */
-    --border-color: #3b3531;
+    --border-color: #d9d1c2;
 
     /* Typography */
     --font-family: 'Ubuntu Mono', 'Courier New', Courier, monospace;
@@ -130,32 +130,30 @@ h1, h2, h3, h4, h5, h6 {
     margin-top: var(--spacing-lg);
     margin-bottom: var(--spacing-md);
     font-weight: 700;
+    color: var(--text-color);
 }
 
 h1 {
-    color: var(--title-color);
     font-size: 2rem;
-    letter-spacing: 0.4px;
 }
 
 h2 {
-    color: var(--subtitle-color);
     font-size: 1.5rem;
 }
 
 h3 {
-    color: var(--subtitle-color);
     font-size: 1.25rem;
 }
 
 h4, h5, h6 {
-    color: var(--subtitle-color);
     font-size: 1rem;
 }
 
 p {
     margin-top: 0;
     margin-bottom: var(--spacing-md);
+    font-kerning: none;
+    font-variant-ligatures: none;
 }
 
 /* ==========================================================================
@@ -220,7 +218,7 @@ input[type="button"]:disabled {
 .button-outline {
     background: transparent;
     color: var(--text-color);
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--text-color);
 }
 
 .button-outline:hover {
@@ -237,7 +235,9 @@ input[type="button"]:disabled {
 }
 
 .button-clear:hover {
+    background: transparent;
     color: var(--accent-color);
+    border-color: transparent;
 }
 
 /* ==========================================================================
@@ -260,7 +260,7 @@ select {
     line-height: 1.4;
     background: var(--background-color);
     color: var(--text-color);
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--text-color);
     outline: none;
     transition: border-color 0.2s;
 }
@@ -292,24 +292,49 @@ label {
    ========================================================================== */
 
 code {
-    background: var(--code-background);
+    background: var(--text-color);
+    color: var(--background-color);
     padding: 0.1rem 0.3rem;
-    border: 1px solid var(--border-color);
     font-family: var(--font-family);
     font-size: 0.9em;
 }
 
 pre {
-    background: var(--code-background);
+    background: var(--background-color);
     padding: var(--spacing-md);
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--text-color);
     overflow-x: auto;
+    position: relative;
 }
 
 pre code {
     border: none;
     padding: 0;
     background: transparent;
+    color: inherit;
+}
+
+.copy-button {
+    position: absolute;
+    top: var(--spacing-xs);
+    right: var(--spacing-xs);
+    background: var(--text-color);
+    color: var(--background-color);
+    border: none;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+pre:hover .copy-button {
+    opacity: 1;
+}
+
+.copy-button:hover {
+    background: var(--accent-color);
+    color: #ffffff;
 }
 
 /* ==========================================================================
@@ -323,13 +348,13 @@ table {
 }
 
 th, td {
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--text-color);
     padding: var(--spacing-sm) var(--spacing-md);
     text-align: left;
 }
 
 th {
-    background: var(--code-background);
+    background: var(--background-color);
     font-weight: 700;
 }
 
@@ -376,7 +401,7 @@ img {
 
 hr {
     border: none;
-    border-top: 1px solid var(--border-color);
+    border-top: 1px solid var(--text-color);
     margin: var(--spacing-lg) 0;
 }
 
@@ -389,7 +414,6 @@ nav {
     background: var(--background-color);
     height: 60px;
     line-height: 1;
-    border-bottom: 1px solid var(--border-color);
 }
 
 nav > div {
@@ -414,10 +438,10 @@ nav a:hover {
 }
 
 nav .brand {
-    font-size: 1.2rem;
+    font-size: 1.7em;
     font-weight: 700;
     border-bottom: 2px solid var(--accent-color);
-    padding-bottom: 2px;
+    padding-bottom: 4px;
 }
 
 nav .brand .separator {

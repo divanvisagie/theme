@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>divanv.com theme</title>
     <link rel="stylesheet" href="divanv.css">
+    <link rel="stylesheet" href="vendor/katex/katex.min.css">
 </head>
 <body>
     <nav>
@@ -104,6 +105,13 @@ console.log(greet('World'));</code></pre>
 
         <hr>
 
+        <h2>Math</h2>
+        <p>Inline: $E = mc^2$</p>
+        <p>Display:</p>
+        <p>$$\\int_{0}^{\\infty} e^{-x^2} dx = \\frac{\\sqrt{\\pi}}{2}$$</p>
+
+        <hr>
+
         <h2>Table</h2>
         <table>
             <thead>
@@ -121,12 +129,12 @@ console.log(greet('World'));</code></pre>
                 </tr>
                 <tr>
                     <td>--background-color</td>
-                    <td>#f8f6f2</td>
+                    <td>#ffffff</td>
                     <td>#282828</td>
                 </tr>
                 <tr>
                     <td>--text-color</td>
-                    <td>#222222</td>
+                    <td>#1f1b18</td>
                     <td>#e6e0d6</td>
                 </tr>
             </tbody>
@@ -163,6 +171,8 @@ console.log(greet('World'));</code></pre>
     </footer>
 
     <script src="vendor/mermaid.min.js"></script>
+    <script src="vendor/katex/katex.min.js"></script>
+    <script src="vendor/katex/auto-render.min.js"></script>
     <script src="divanv.js"></script>
 </body>
 </html>

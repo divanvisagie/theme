@@ -6,7 +6,7 @@ A minimal theme package for divanv.com projects.
 
 - **CSS** - Variables, typography, components (light/dark mode)
 - **Fonts** - Ubuntu Mono
-- **JS** - Mermaid diagrams, code copy button
+- **JS** - Mermaid diagrams, KaTeX auto-render, code copy button
 
 ## Usage
 
@@ -23,8 +23,8 @@ A minimal theme package for divanv.com projects.
 | Variable | Light | Dark |
 |----------|-------|------|
 | `--accent-color` | #d65d0e | #d65d0e |
-| `--background-color` | #f8f6f2 | #282828 |
-| `--text-color` | #222222 | #e6e0d6 |
+| `--background-color` | #ffffff | #282828 |
+| `--text-color` | #1f1b18 | #e6e0d6 |
 | `--link-color` | #1a4fb5 | #7fa6ff |
 
 ## Contrast Guidance

@@ -5,7 +5,7 @@ A minimal theme package for divanv.com projects.
 ## What's Included
 
 - **CSS** - Variables, typography, components (light/dark mode)
-- **Fonts** - Ubuntu Mono
+- **Fonts** - IBM Plex Serif (body), IBM Plex Mono (code), Ubuntu Mono (logo/buttons)
 - **JS** - Mermaid diagrams, KaTeX auto-render, code copy button
 
 ## Usage

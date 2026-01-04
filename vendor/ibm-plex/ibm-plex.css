@@ -1,0 +1,28 @@
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/-F63fjptAgt5VM-kVkqdyU8n5ig.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/-F6qfjptAgt5VM-kVkqdyU8n3pQP8lc.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'IBM Plex Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/jizDREVNn1dOx-zrZ2X3pZvkThUY.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'IBM Plex Serif';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/jizAREVNn1dOx-zrZ2X3pZvkTi2k_hIz.ttf') format('truetype');
+}

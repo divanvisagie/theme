@@ -10,6 +10,8 @@
    Fonts
    ========================================================================== */
 
+@import url('vendor/ibm-plex/ibm-plex.css');
+
 @font-face {
     font-family: 'Ubuntu Mono';
     src: url('fonts/UbuntuMono-Regular.ttf') format('truetype');
@@ -67,7 +69,9 @@
     --border-color: #d9d1c2;
 
     /* Typography */
-    --font-family: 'Ubuntu Mono', 'Courier New', Courier, monospace;
+    --font-family-body: 'IBM Plex Serif', 'Times New Roman', serif;
+    --font-family-mono: 'IBM Plex Mono', 'Courier New', Courier, monospace;
+    --font-family-ubuntu-mono: 'Ubuntu Mono', 'Courier New', Courier, monospace;
     --font-size: 14pt;
     --line-height: 1.7;
 
@@ -103,7 +107,7 @@
 }
 
 html {
-    font-family: var(--font-family);
+    font-family: var(--font-family-body);
     font-size: var(--font-size);
     line-height: var(--line-height);
     background: var(--background-color);
@@ -183,7 +187,7 @@ input[type="submit"],
 input[type="button"] {
     display: inline-block;
     padding: var(--spacing-sm) var(--spacing-md);
-    font-family: var(--font-family);
+    font-family: var(--font-family-ubuntu-mono);
     font-size: inherit;
     font-weight: 400;
     line-height: 1.4;
@@ -255,7 +259,7 @@ select {
     display: block;
     width: 100%;
     padding: var(--spacing-sm) var(--spacing-md);
-    font-family: var(--font-family);
+    font-family: var(--font-family-body);
     font-size: inherit;
     line-height: 1.4;
     background: var(--background-color);
@@ -295,7 +299,7 @@ code {
     background: var(--text-color);
     color: var(--background-color);
     padding: 0.1rem 0.3rem;
-    font-family: var(--font-family);
+    font-family: var(--font-family-mono);
     font-size: 0.9em;
 }
 
@@ -312,6 +316,7 @@ pre code {
     padding: 0;
     background: transparent;
     color: inherit;
+    font-family: var(--font-family-mono);
 }
 
 .copy-button {
@@ -323,6 +328,7 @@ pre code {
     border: none;
     padding: 0.2rem 0.6rem;
     font-size: 0.85rem;
+    font-family: var(--font-family-mono);
     cursor: pointer;
     opacity: 0;
     transition: opacity 0.2s;
@@ -440,6 +446,7 @@ nav a:hover {
 nav .brand {
     font-size: 1.7em;
     font-weight: 700;
+    font-family: var(--font-family-ubuntu-mono);
     border-bottom: 2px solid var(--accent-color);
     padding-bottom: 4px;
 }
